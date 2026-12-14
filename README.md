@@ -2,7 +2,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danganronpa:Last Ultimate </title>
+    <title>Danganronpa:Last Ultimate</title>
     <style>
         /* Basic Reset & Typography */
         * {
@@ -151,7 +151,7 @@
     </main>
 
     <footer id="contact">
-        <p>&copy; 2026 BrandName. All rights reserved.</p>
+        <p>&copy; 2026 =Danganronpa Last Ultimate. All rights reserved.</p>
     </footer>
 
 </body>
