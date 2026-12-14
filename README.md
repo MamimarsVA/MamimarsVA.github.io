@@ -1,3 +1,3 @@
 <!DOCTYPE html> 
 <html> 
-<title> Danganronpa:Last ultimate </title>
+<title> Danganronpa:Last ultimate 
