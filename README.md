@@ -1,9 +1,8 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Classic Website Template</title>
+    <title>Danganronpa:Last Ultimate </title>
     <style>
         /* Basic Reset & Typography */
         * {
@@ -15,7 +14,7 @@
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.6;
             color: #800000;
-            background-color: #950606;
+            background-color: #330000;
         }
         a {
             text-decoration: none;
