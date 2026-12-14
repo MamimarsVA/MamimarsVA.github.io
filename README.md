@@ -15,7 +15,7 @@
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.6;
             color: #800000;
-            background-color: #FF0000;
+            background-color: #950606;
         }
         a {
             text-decoration: none;
